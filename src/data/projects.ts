@@ -23,17 +23,17 @@ export const projectsData: Record<'en' | 'es', LocalizedProject[]> = {
       date: 'August 2026',
       description: 'End-to-end Machine Learning platform engineered during the Oracle Next Education (ONE) Hackathon. Features an NLP transaction classification pipeline, a multivariate financial health diagnostic model, and multi-container cloud deployment.',
       highlights: [
-        'Categorized 240,000+ financial records across 10 classes using Scikit-learn (TF-IDF + Linear Classifier) with 99.0% test accuracy.',
+        'Categorized 240,000+ financial records across 10 classes using Scikit-learn (TF-IDF + Linear Classifier) evaluated via Macro & Weighted F1-Scores.',
         'Serialized Scikit-learn pipelines to ONNX (skl2onnx) for native in-memory execution inside a Java 17 / Spring Boot backend (< 0.8ms latency).',
-        'Enforced strict data leakage prevention via temporal splits and optimized hyperparameters using GridSearchCV across 36 candidates (3-fold CV).',
+        'Enforced strict data leakage prevention via temporal splits and optimized hyperparameters using GridSearchCV across 36 candidates (Stratified CV).',
         'Orchestrated 4 microservices (Vue 3, Spring Boot, MySQL, Jupyter) using Docker Compose and deployed to Oracle Cloud Infrastructure (OCI Compute).'
       ],
       technologies: ['Python', 'Scikit-Learn', 'NLP (TF-IDF)', 'ONNX', 'Java Spring Boot', 'Docker Compose', 'MySQL', 'Oracle Cloud (OCI)'],
       metrics: [
-        { label: 'Test Accuracy', value: '99.0%' },
-        { label: 'Transactions', value: '240k+' },
-        { label: 'Inference Latency', value: '< 0.8 ms' },
-        { label: 'Microservices', value: '4 Containers' }
+        { label: 'Evaluation Metric', value: 'Weighted F1' },
+        { label: 'Dataset Scope', value: '240k+ Trans.' },
+        { label: 'Inference Latency', value: '< 0.8 ms (ONNX)' },
+        { label: 'Architecture', value: '4 Containers' }
       ],
       githubUrl: 'https://github.com/reddjedet',
       featured: true
@@ -70,17 +70,17 @@ export const projectsData: Record<'en' | 'es', LocalizedProject[]> = {
       date: 'Agosto 2026',
       description: 'Solución integral desarrollada durante el Hackathon de Oracle Next Education (ONE). Incluye un pipeline de Procesamiento de Lenguaje Natural (PLN) para categorizar transacciones bancarias, un modelo de evaluación de salud financiera y despliegue multi-contenedor en la nube.',
       highlights: [
-        'Clasificación de 240.000+ transacciones financieras en 10 categorías mediante Scikit-learn (TF-IDF + Clasificador Lineal) con 99.0% de exactitud en test.',
+        'Clasificación de 240.000+ transacciones financieras en 10 categorías mediante Scikit-learn (TF-IDF + Clasificador Lineal) evaluado con Macro y Weighted F1-Score.',
         'Serialización de modelos a formato ONNX (skl2onnx) para inferencia nativa en Java 17 / Spring Boot con latencia menor a 0.8ms.',
-        'Prevención estricta de fuga de datos (data leakage) con validación temporal y búsqueda de hiperparámetros con GridSearchCV (36 configuraciones).',
+        'Prevención estricta de fuga de datos (data leakage) con particiones temporales y validación cruzada estratificada con GridSearchCV.',
         'Orquestación de 4 microservicios (Vue 3, Spring Boot, MySQL, Jupyter) con Docker Compose en Oracle Cloud Infrastructure (OCI).'
       ],
       technologies: ['Python', 'Scikit-Learn', 'NLP (TF-IDF)', 'ONNX', 'Java Spring Boot', 'Docker Compose', 'MySQL', 'Oracle Cloud (OCI)'],
       metrics: [
-        { label: 'Exactitud en Test', value: '99.0%' },
-        { label: 'Transacciones', value: '240k+' },
-        { label: 'Latencia Inferencia', value: '< 0.8 ms' },
-        { label: 'Microservicios', value: '4 Contenedores' }
+        { label: 'Métrica Clave', value: 'Weighted F1' },
+        { label: 'Transacciones', value: '240k+ Trans.' },
+        { label: 'Latencia Inferencia', value: '< 0.8 ms (ONNX)' },
+        { label: 'Arquitectura', value: '4 Contenedores' }
       ],
       githubUrl: 'https://github.com/reddjedet',
       featured: true

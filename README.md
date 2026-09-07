@@ -82,7 +82,7 @@ graph TD
 
 ### 1. [FinanceAI](https://github.com/reddjedet) — Intelligent Financial Diagnostic & NLP Platform
 * **Domain:** Natural Language Processing (NLP) & Cross-Language MLOps.
-* **Core Achievement:** Classified 240,000+ financial transaction records across 10 classes with **99.0% test accuracy** using Scikit-Learn TF-IDF vectorization.
+* **Core Achievement:** Classified 240,000+ financial transaction records across 10 classes using Scikit-Learn (TF-IDF + Linear Classifier) evaluated via Macro & Weighted F1-Scores.
 * **MLOps Highlight:** Serialized pipelines to **ONNX format (`skl2onnx`)** for native in-memory execution inside a **Java 17 / Spring Boot** backend, reducing latency to **< 0.8ms** (a 98.2% latency reduction compared to external Python REST APIs).
 * **Cloud Architecture:** Orchestrated 4 microservices (Vue 3, Spring Boot, MySQL, Jupyter) using Docker Compose on Oracle Cloud Infrastructure (OCI Compute).
 
