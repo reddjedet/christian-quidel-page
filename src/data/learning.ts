@@ -26,8 +26,8 @@ export const coursesData: Record<'en' | 'es', Course[]> = {
       title: 'Curso Profesional de Docker',
       institution: 'CódigoFacilito',
       platform: 'CódigoFacilito',
-      status: 'in_progress',
-      statusDate: 'In Progress • 2026',
+      status: 'completed',
+      statusDate: 'Completed • 2026',
       description: 'Hands-on containerization of Machine Learning pipelines and microservices: optimized multi-stage Dockerfile architecture, multi-container Docker Compose orchestration, volume persistence, and isolated network configuration.',
       skills: ['Docker', 'Docker Compose', 'Multi-stage Builds', 'Isolated Networks', 'Volume Persistence', 'CI/CD Containerization']
     }
@@ -48,8 +48,8 @@ export const coursesData: Record<'en' | 'es', Course[]> = {
       title: 'Curso Profesional de Docker',
       institution: 'CódigoFacilito',
       platform: 'CódigoFacilito',
-      status: 'in_progress',
-      statusDate: 'En Curso • 2026',
+      status: 'completed',
+      statusDate: 'Completado • 2026',
       description: 'Contenedorización avanzada para pipelines de Machine Learning y microservicios: construcción de Dockerfiles multi-stage optimizados, orquestación multi-contenedor con Docker Compose, persistencia de volúmenes y redes aisladas.',
       skills: ['Docker', 'Docker Compose', 'Builds Multi-stage', 'Redes Aisladas', 'Persistencia de Volúmenes', 'CI/CD Contenedores']
     }
