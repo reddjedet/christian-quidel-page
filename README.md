@@ -84,7 +84,7 @@ This is a static Astro site; it needs no server, database, API token, or Worker.
 
 1. Push the repository to GitHub and, in Cloudflare, create a **Pages** project connected to that repository.
 2. Set the production branch to `main`, the build command to `npm run build`, and the output directory to `dist`.
-3. Use Node.js 22 or newer for the build environment. The repository's `.nvmrc` and `engines` setting document this requirement.
+3. Use Node.js 22.23.4 or newer. In Cloudflare Pages, set the build environment variable `NODE_VERSION` to `22.23.4`.
 4. In **Custom domains**, add `christianquidel.stream` and follow Cloudflare's DNS instructions. Use the apex domain as canonical; only add `www` if you intend to redirect it to the apex.
 5. In **SSL/TLS**, enable **Always Use HTTPS**. Keep Cloudflare account MFA enabled and do not put API tokens in the repository or frontend.
 6. After deployment, check `/`, `/es/`, `/404.html`, `/robots.txt`, `/sitemap.xml`, and the response headers. Preview deployments use separate URLs and should not replace the custom domain as canonical.
@@ -110,7 +110,7 @@ Cloudflare Pages serves the static security headers from `public/_headers`. Revi
 ## 💻 Local Development
 
 ### Prerequisites
-* **Node.js** `>= 22`
+* **Node.js** `>= 22.23.4`
 * **npm** `>= 9.0.0`
 
 ### Quick Start
