@@ -13,11 +13,11 @@ interface Props {
 const {
   title = 'Christian Quidel | Data Scientist Trainee & MLOps',
   description = 'Portfolio and technical microblog of Christian Quidel. Data Science, Machine Learning, MLOps (ONNX), Python, SQL, and Cloud Architecture on Oracle Cloud Infrastructure.',
-  image = '/images/og-preview.png',
+  image,
   lang = 'en'
 } = Astro.props;
 
-const canonicalURL = new URL(Astro.url.pathname, Astro.site || 'https://christian-quidel-page.vercel.app');
+const canonicalURL = new URL(Astro.url.pathname, Astro.site);
 ---
 
 <!DOCTYPE html>
@@ -39,14 +39,14 @@ const canonicalURL = new URL(Astro.url.pathname, Astro.site || 'https://christia
   <meta property="og:url" content={canonicalURL} />
   <meta property="og:title" content={title} />
   <meta property="og:description" content={description} />
-  <meta property="og:image" content={image} />
+  {image && <meta property="og:image" content={new URL(image, Astro.site)} />}
 
   <!-- Twitter / X Cards -->
   <meta property="twitter:card" content="summary_large_image" />
   <meta property="twitter:url" content={canonicalURL} />
   <meta property="twitter:title" content={title} />
   <meta property="twitter:description" content={description} />
-  <meta property="twitter:image" content={image} />
+  {image && <meta property="twitter:image" content={new URL(image, Astro.site)} />}
 
   <!-- Fuentes -->
   <link rel="preconnect" href="https://fonts.googleapis.com">

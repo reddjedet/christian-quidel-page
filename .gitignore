@@ -60,3 +60,6 @@ desktop.ini
 start.sh
 stop.sh
 *.sh
+
+# Local implementation handoff
+bitacora.md

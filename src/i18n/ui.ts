@@ -36,6 +36,15 @@ export const ui = {
     'projects.repoBtn': 'View Repository',
     'projects.demoBtn': 'Live Demo →',
     'projects.techTitle': 'Key Technical Highlights:',
+    'projects.filterLabel': 'Filter projects',
+    'projects.filterAll': 'All',
+    'projects.category.ml': 'Machine learning',
+    'projects.category.finance': 'Finance',
+    'projects.category.tools': 'Market tools',
+    'projects.category.analytics': 'Analytics',
+    'projects.milestones': 'Project milestones',
+    'projects.screenshotsPending': 'Project screenshots will be added soon.',
+    'projects.disclaimer': 'Financial analysis tools are for educational purposes only and are not investment advice. Backtests are hypothetical and do not represent personal trading results.',
 
     // Benchmark / Metrics
     'metrics.tag': 'Performance & MLOps Metrics',
@@ -123,6 +132,15 @@ export const ui = {
     'projects.repoBtn': 'Ver Repositorio',
     'projects.demoBtn': 'Demo en Vivo →',
     'projects.techTitle': 'Aspectos Técnicos Destacados:',
+    'projects.filterLabel': 'Filtrar proyectos',
+    'projects.filterAll': 'Todos',
+    'projects.category.ml': 'Machine learning',
+    'projects.category.finance': 'Finanzas',
+    'projects.category.tools': 'Herramientas de mercado',
+    'projects.category.analytics': 'Analítica',
+    'projects.milestones': 'Hitos del proyecto',
+    'projects.screenshotsPending': 'Próximamente se agregarán capturas del proyecto.',
+    'projects.disclaimer': 'Las herramientas de análisis financiero son educativas y no constituyen asesoramiento de inversión. Los backtests son hipotéticos y no representan resultados de operaciones personales.',
 
     // Benchmark / Metrics
     'metrics.tag': 'Rendimiento & Métricas MLOps',
