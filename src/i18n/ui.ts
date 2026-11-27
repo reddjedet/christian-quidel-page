@@ -13,7 +13,7 @@ export const ui = {
     // Hero
     'hero.badge': 'Open to Work • Remote / Global (UTC-3)',
     'hero.title': 'Christian Quidel',
-    'hero.subtitle': 'Data Scientist Trainee • MLOps • Python & Cloud Architecture',
+    'hero.subtitle': 'Data Scientist • MLOps • Python & Cloud Architecture',
     'hero.pitch': 'Oracle Next Education (ONE) & Alura Latam graduate with a prior background in high-stakes diagnostic imaging (ICU, Coronary Care, Neonatology). I transform complex data into high-performance, production-ready Machine Learning pipelines, specializing in sub-millisecond ONNX inference, cloud infrastructure (OCI), and antifragile statistical rigor.',
     'hero.btnProjects': 'View Projects',
     'hero.btnFollowX': 'Follow on X (@CDanqui)',
@@ -89,7 +89,7 @@ export const ui = {
     'learning.skillsTitle': 'Key Skills & Competencies:',
 
     // Contact Section
-    'contact.title': 'Looking to hire a Data Scientist Trainee with a production mindset?',
+    'contact.title': 'Looking to hire a Data Scientist with a production mindset?',
     'contact.desc': 'I am available to join global teams in 100% remote roles. Open to Data Science, Machine Learning, or Data Analytics positions.',
     'contact.linkedInBtn': 'LinkedIn Profile',
 
@@ -109,7 +109,7 @@ export const ui = {
     // Hero
     'hero.badge': 'Open to Work • Remoto / Global (UTC-3)',
     'hero.title': 'Christian Quidel',
-    'hero.subtitle': 'Data Scientist Trainee • MLOps • Python & Cloud Architecture',
+    'hero.subtitle': 'Ciencia de Datos • MLOps • Python y Arquitectura Cloud',
     'hero.pitch': 'Egresado de Oracle Next Education (ONE) & Alura Latam con sólida trayectoria previa en diagnóstico por imágenes hospitalario (UCI, Terapia y Neonatología). Transformo datos complejos en soluciones de Machine Learning de alto rendimiento listas para producción, con foco en inferencia nativa ONNX, arquitectura en la nube (OCI) y rigor antifrágil.',
     'hero.btnProjects': 'Ver Proyectos',
     'hero.btnFollowX': 'Seguir en X (@CDanqui)',
@@ -185,7 +185,7 @@ export const ui = {
     'learning.skillsTitle': 'Competencias & Habilidades Clave:',
 
     // Contact Section
-    'contact.title': '¿Buscas incorporar un Data Scientist Trainee con criterio de producción?',
+    'contact.title': '¿Buscas incorporar un Data Scientist con criterio de producción?',
     'contact.desc': 'Estoy disponible para sumarme a equipos globales en modalidad 100% remota. Abierto a posiciones de Data Science, Machine Learning o Data Analytics.',
     'contact.linkedInBtn': 'LinkedIn Profile',
 

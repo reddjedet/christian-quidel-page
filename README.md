@@ -145,7 +145,7 @@ npm run preview
 ## 👨‍💻 Author & Contact
 
 **Christian Quidel**  
-*Data Scientist Trainee • MLOps • Python & Cloud Architecture*
+*Data Scientist • MLOps • Python & Cloud Architecture*
 
 * 📍 **Location:** Buenos Aires, Argentina (Open to Remote | UTC-3)
 * 💼 **LinkedIn:** [linkedin.com/in/quidelchristian](https://linkedin.com/in/quidelchristian)
